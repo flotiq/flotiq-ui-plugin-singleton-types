@@ -4,6 +4,9 @@
 
 # Singleton types
 
+> [!NOTE]
+> This plugin is archived because its functionality has been moved to Flotiq's core. You can still use it as an inspiration for your own plugins.
+
 ## Usage
 
 Select content types that should only contain one record.
